@@ -1,8 +1,8 @@
 /// <reference types="cypress" />
 
-const { email, senha } = require('../fixtures/data.json')
-const { profilePage } = require("../support/pages/profile.page")
-const { homePage } = require("../support/pages/home.page.js");
+const { usuario, senha } = require('../fixtures/perfil.json')
+const { profilePage } = require("../support/page_objects/profile.page")
+const { homePage } = require("../support/page_objects/home.page.js");
 
 describe('Teste de Autenticação', () => {
 
@@ -11,7 +11,7 @@ describe('Teste de Autenticação', () => {
   })
 
   beforeEach(() => {
-    cy.task('tabNavigation', { user: email, pass: senha })
+    cy.task('tabNavigation', { user: usuario, pass: senha })
     // cy.visit('/')
     // cy.login(email, senha)
   })
@@ -19,7 +19,7 @@ describe('Teste de Autenticação', () => {
   it('deve fazer o login com sucesso', () => {
     cy.visit('/')
     homePage.openMenu('Account')
-    profilePage.customerName().should('have.text', 'EBAC Cliente')
+    profilePage.customerName().should('have.text', 'Atreus Levy')
   })
 
   afterEach(() => {

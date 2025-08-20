@@ -1,0 +1,26 @@
+[
+    {
+      "nomeProduto": "Josie Yoga Jacket",
+      "tamanho": "XS",
+      "cor": "Black",
+      "quantidade": 1
+    },
+    {
+      "nomeProduto": "Augusta Pullover Jacket",
+      "tamanho": "XS",
+      "cor": "Blue",
+      "quantidade": 1
+    },
+    {
+      "nomeProduto": "Ingrid Running Jacket",
+      "tamanho": "XL",
+      "cor": "Orange",
+      "quantidade": 1
+    },
+    {
+      "nomeProduto": "Stellar Solar Jacket",
+      "tamanho": "S",
+      "cor": "Yellow",
+      "quantidade": 1
+    }
+  ]

@@ -9,7 +9,10 @@
   "author": "ernestosbarbosa",
   "license": "ISC",
   "dependencies": {
-    "cypress": "^13.6.3",
-    "puppeteer": "^21.9.0"
+    "cypress": "^13.17.0",
+    "puppeteer": "^24.16.2"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0"
   }
 }
