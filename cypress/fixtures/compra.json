@@ -1,0 +1,21 @@
+{
+    "success": true,
+    "product": {
+        "_id": "67c8d8126145e1d74826ecac",
+        "categories": [],
+        "photos": [
+            "https://exemplo.com/camiseta.jpg"
+        ],
+        "visible": true,
+        "additionalDetails": [],
+        "name": "Camiseta EBAC",
+        "price": 149.99,
+        "quantity": 24,
+        "description": "Camiseta 100% algodão",
+        "popular": true,
+        "specialPrice": 149.99,
+        "createdAt": "2025-03-05T23:02:42.300Z",
+        "updatedAt": "2025-09-14T15:36:23.986Z",
+        "__v": 0
+    }
+}
