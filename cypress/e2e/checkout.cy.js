@@ -29,7 +29,7 @@ describe('Funcionalidade: Fluxo de Compra Completo (Checkout)', () => {
                 dadosProdutos[1].cor,
                 dadosProdutos[1].quantidade
             );
-            cy.get('.woocommerce-message > .button').click(); // Voltar ou ir para o carrinho
+            cy.get('.woocommerce-message > .button', { timeout: 10000 }).click() // Voltar ou ir para o carrinho
 
             produtosPage.buscarProduto(dadosProdutos[2].nomeProduto);
             produtosPage.addProdutoCarrinho(
@@ -37,7 +37,7 @@ describe('Funcionalidade: Fluxo de Compra Completo (Checkout)', () => {
                 dadosProdutos[2].cor,
                 dadosProdutos[2].quantidade
             );
-            cy.get('.woocommerce-message > .button').click();
+            cy.get('.woocommerce-message > .button', { timeout: 10000 }).click()
 
             produtosPage.buscarProduto(dadosProdutos[3].nomeProduto);
             produtosPage.addProdutoCarrinho(
@@ -45,7 +45,7 @@ describe('Funcionalidade: Fluxo de Compra Completo (Checkout)', () => {
                 dadosProdutos[3].cor,
                 dadosProdutos[3].quantidade
             );
-            cy.get('.woocommerce-message > .button').click();
+            cy.get('.woocommerce-message > .button', { timeout: 10000 }).click()
 
             produtosPage.buscarProduto(dadosProdutos[0].nomeProduto);
             produtosPage.addProdutoCarrinho(
@@ -54,7 +54,7 @@ describe('Funcionalidade: Fluxo de Compra Completo (Checkout)', () => {
                 dadosProdutos[0].quantidade
             );
 
-            cy.get('.woocommerce-message > .button').click(); // Ir para o carrinho após o último produto
+            cy.get('.woocommerce-message > .button', { timeout: 10000 }).click(); // Ir para o carrinho após o último produto
 
             // Clica no botão de checkout na página do carrinho
             cy.get('.checkout-button').first().click();

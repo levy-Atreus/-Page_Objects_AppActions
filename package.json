@@ -4,8 +4,12 @@
   "description": "Dicas",
   "main": "index.js",
   "scripts": {
-    "test": "npx cypress run"
-  },
+  "test": "npm run cy:run",
+  "start": "npx serverest",
+  "cy:run": "npx cypress run",
+  "cy:report": "npx mochawesome-merge ./mochawesome-report/mochawesome*.json > mochawesome-report/mochawesome-report.json",
+  "cy:run-ci": "start-server-and-test start http://localhost:3000/api-doc test"
+},
   "author": "ernestosbarbosa",
   "license": "ISC",
   "dependencies": {
